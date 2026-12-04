@@ -9,7 +9,12 @@ This document explains how project documents refer to one another. It is an inde
 | [Project Bible](PROJECT_BIBLE.md) | Mission, player assumptions, content priorities, research and editorial standards | Canonical project policy |
 | [Agent Instructions](../AGENTS.md) | Operational rules for agents and contributors | Must follow the Project Bible |
 | [Repository README](../README.md) | Public-facing project summary and site setup | Summary only; must agree with the Bible |
-| Guide-specific source notes | Evidence, calculations, and route research for an individual guide | Applies only to that guide; not global policy |
+| [Carpenter 1–20 source notes](sources/carpenter-1-20.md) | Evidence, quest material arithmetic, and route decisions for the first crafting guide | Guide-specific research |
+
+## Published guide entry points
+
+- [Crafting hub](../crafting/index.html) — index of the eight crafting classes.
+- [Carpenter 1–20](../crafting/carpenter/1-20.html) — first published class route.
 
 ## Core terms
 
