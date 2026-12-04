@@ -7,14 +7,28 @@ This document explains how project documents refer to one another. It is an inde
 | Document | Purpose | Authority |
 |---|---|---|
 | [Project Bible](PROJECT_BIBLE.md) | Mission, player assumptions, content priorities, research and editorial standards | Canonical project policy |
-| [Agent Instructions](../AGENTS.md) | Operational rules for agents and contributors | Must follow the Project Bible |
+| [Agent Instructions](../AGENTS.md) | Instructions for AI agents and contributors | Must follow the Project Bible |
 | [Repository README](../README.md) | Public-facing project summary and site setup | Summary only; must agree with the Bible |
+| [Crafting 1–20 guide stems](guides/crafting/README.md) | Editorial index and shared verification standards for all eight Disciples of the Hand | Working guide content; not publication-ready |
 | [Carpenter 1–20 source notes](sources/carpenter-1-20.md) | Evidence, quest material arithmetic, and route decisions for the first crafting guide | Guide-specific research |
 
 ## Published guide entry points
 
 - [Crafting hub](../crafting/index.html) — index of the eight crafting classes.
 - [Carpenter 1–20](../crafting/carpenter/1-20.html) — first published class route.
+
+## Working guide stems
+
+The following eight Markdown stems organize the supplied level 1–20 route notes into a consistent editorial structure. They are research drafts, not verified player-facing instructions.
+
+- [Carpenter 1–20](guides/crafting/carpenter-1-20.md)
+- [Blacksmith 1–20](guides/crafting/blacksmith-1-20.md)
+- [Armorer 1–20](guides/crafting/armorer-1-20.md)
+- [Goldsmith 1–20](guides/crafting/goldsmith-1-20.md)
+- [Leatherworker 1–20](guides/crafting/leatherworker-1-20.md)
+- [Weaver 1–20](guides/crafting/weaver-1-20.md)
+- [Alchemist 1–20](guides/crafting/alchemist-1-20.md)
+- [Culinarian 1–20](guides/crafting/culinarian-1-20.md)
 
 ## Core terms
 
@@ -31,7 +45,7 @@ This document explains how project documents refer to one another. It is an inde
 2. Link to Agent Instructions for repository workflow and contribution rules.
 3. Link to this file when a contributor needs the canonical document map or terminology.
 4. Guide pages should link to relevant prerequisite guides and explain the prerequisite in context. A link alone is not enough when the reader needs to know why the prerequisite matters.
-5. Use relative Markdown links inside repository documentation.
+5. Use relative links inside repository documentation.
 6. When renaming or moving a canonical document, update this map, the README, and all inbound links.
 7. Avoid circular references that force readers to chase documents for basic instructions. Each document should be useful on its own for its stated purpose.
 8. The Project Bible is the policy source of truth; this map is not a second policy source.
