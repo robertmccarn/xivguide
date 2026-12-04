@@ -1,22 +1,24 @@
 # XIV Level 0
 
-A beginner-first guide to **Final Fantasy XIV**, written for someone starting from absolutely nothing.
+Beginner-first Final Fantasy XIV progression guides for a genuinely fresh character and account, with **crafting and gathering as the flagship focus**.
 
-## Mission
+## Project mission
 
-Help a player progress from a fresh character and a fresh account into a confident, self-sufficient FFXIV player. Guides assume the reader:
+Help a new player become capable and self-sufficient without assuming inherited gil, gear, materials, mounts, retainers, unlocks, established characters, or help from veteran players.
 
-- Is starting at level 1 on a brand-new character.
-- Has no gil, gear, mounts, unlocks, retainers, or established characters to rely on.
-- Has no experienced friend supplying items, money, or shortcuts.
-- May be playing on the Free Trial, or on a newly purchased full account.
-- May know nothing about FFXIV terminology, systems, or progression.
+The default route assumes normal MSQ progression: the Main Scenario Quest has advanced at least as far as the class or job level covered by a guide. A Blacksmith guide for level 13, for example, may assume the character has progressed the MSQ to at least around level 13. This is not a no-MSQ challenge.
 
-**Editorial rule: assume nothing.** Explain what to do, where to go, how to unlock it, what it costs, and whether it is available on the Free Trial. Clearly distinguish Free Trial limitations from full-account options. Never assume access to paid expansions, market-board purchases, player-to-player trading, or resources a fresh account would not have.
+Guides explain prerequisites, where to go, what to unlock, required materials and how to obtain them, step-by-step progression, and Free Trial versus paid-account differences. Other crafting and gathering classes are not assumed to be leveled.
 
-The intended journey starts with a true beginner and builds understanding step by step: character creation, first quests, combat and jobs, main scenario progression, systems and unlocks, gear, gil, travel, duties, and eventually broader play.
+## Project documentation
 
-There is no published guide content yet. This repository currently provides only the static-site foundation.
+- [Project Bible](docs/PROJECT_BIBLE.md) — mission, canonical player assumptions, content priorities, research and editorial standards.
+- [Agent Instructions](AGENTS.md) — instructions for AI agents and contributors.
+- [Self-References and Repository Map](docs/SELF_REFERENCES.md) — canonical document index, terminology, and cross-reference rules.
+
+## Site status
+
+The repository currently provides the static-site foundation. Published guide content is still in preparation.
 
 ## Cloudflare Pages
 
@@ -31,8 +33,6 @@ Connect this GitHub repository to Cloudflare Pages.
 Cloudflare Pages serves `index.html` directly. No build step is required.
 
 ## Local preview
-
-Serve the repository root with any static file server:
 
 ```bash
 python -m http.server 8000
