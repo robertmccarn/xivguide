@@ -80,6 +80,19 @@ Treat supplied guides, pasted text, spreadsheets, and notes as source material t
 - Identify assumptions that do not match the XIV Level 0 fresh-character baseline.
 - If sources conflict, describe the conflict and resolve it with appropriate evidence; do not silently blend them.
 
+## Branch and release workflow
+
+Use this branch model:
+
+- **`main` is production.** It is the authoritative, deployable state of the site. Cloudflare Pages production deployments must track `main`.
+- **`develop` is the working branch.** Make routine content, documentation, and site changes on `develop`, not directly on `main`.
+- **Promote through review.** When work on `Dev` is ready, open a pull request from `develop` into `main`. Review the diff, verify links and the static site, then merge.
+- **Keep production stable.** Do not force-push, reset, or rewrite `main`. Do not commit experimental or unfinished work directly to `main`.
+- **Preview deployments.** Cloudflare Pages may create preview deployments for `develop` and other non-production branches; treat these as previews, not production.
+- **Branch naming.** Use `develop` as the shared integration branch. Short-lived feature branches may be created from `develop` when useful, then merged back into `develop`.
+
+Before starting work, confirm the active branch. If the requested change is routine development, target `develop`. Only target `main` for an explicitly requested production hotfix or approved promotion.
+
 ## Repository and implementation rules
 
 - Keep the site static and compatible with Cloudflare Pages unless the user explicitly changes the architecture.
