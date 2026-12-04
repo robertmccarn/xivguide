@@ -18,7 +18,7 @@ Guides explain prerequisites, where to go, what to unlock, required materials an
 
 ## Site status
 
-The repository currently provides the static-site foundation. Published guide content is still in preparation.
+The static site now includes a Crafting hub and its first detailed route: [Carpenter levels 1–20](crafting/carpenter/1-20.html). The remaining seven crafter guides are planned and will be added as they are researched and verified.
 
 ## Cloudflare Pages
 
