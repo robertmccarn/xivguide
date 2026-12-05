@@ -19,6 +19,19 @@ The default XIV Level 0 reader is on a fresh character and account, advances the
 - [Alchemist 1–20](alchemist-1-20.md)
 - [Culinarian 1–20](culinarian-1-20.md)
 
+## Level 20–35 guide stems
+
+- [Carpenter 20–35](carpenter-20-35.md)
+- [Blacksmith 20–35](blacksmith-20-35.md)
+- [Armorer 20–35](armorer-20-35.md)
+- [Goldsmith 20–35](goldsmith-20-35.md)
+- [Leatherworker 20–35](leatherworker-20-35.md)
+- [Weaver 20–35](weaver-20-35.md)
+- [Alchemist 20–35](alchemist-20-35.md)
+- [Culinarian 20–35](culinarian-20-35.md)
+
+The 20–35 stems use three five-level brackets and are editorial drafts pending recipe, source, quest, HQ, and EXP verification.
+
 ## Shared route hypothesis to verify
 
 The source notes propose a common structure:
