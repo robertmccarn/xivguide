@@ -9,26 +9,28 @@ This document explains how project documents refer to one another. It is an inde
 | [Project Bible](PROJECT_BIBLE.md) | Mission, player assumptions, content priorities, research and editorial standards | Canonical project policy |
 | [Agent Instructions](../AGENTS.md) | Instructions for AI agents and contributors | Must follow the Project Bible |
 | [Repository README](../README.md) | Public-facing project summary and site setup | Summary only; must agree with the Bible |
-| [Crafting 1–20 guide stems](guides/crafting/README.md) | Editorial index and shared verification standards for all eight Disciples of the Hand | Working guide content; not publication-ready |
+| [Crafting guide stems](guides/crafting/README.md) | Editorial index and shared verification standards for all eight Disciples of the Hand | Working guide content; not publication-ready |
 | [Carpenter 1–20 source notes](sources/carpenter-1-20.md) | Evidence, quest material arithmetic, and route decisions for the first crafting guide | Guide-specific research |
 
 ## Published guide entry points
 
-- [Crafting hub](../crafting/index.html) — index of the eight crafting classes.
+- [Crafting hub](../crafting/index.html) — Explorer's Journal index for all eight crafting classes and both editorial ranges.
 - [Carpenter 1–20](../crafting/carpenter/1-20.html) — first published class route.
 
-## Working guide stems
+## Integrated editorial pages
 
-The following eight Markdown stems organize the supplied level 1–20 route notes into a consistent editorial structure. They are research drafts, not verified player-facing instructions.
+All sixteen editorial stems now have matching site pages. These pages retain their research content and are explicitly labelled verification pending; they are not verified player-facing walkthroughs.
 
-- [Carpenter 1–20](guides/crafting/carpenter-1-20.md)
-- [Blacksmith 1–20](guides/crafting/blacksmith-1-20.md)
-- [Armorer 1–20](guides/crafting/armorer-1-20.md)
-- [Goldsmith 1–20](guides/crafting/goldsmith-1-20.md)
-- [Leatherworker 1–20](guides/crafting/leatherworker-1-20.md)
-- [Weaver 1–20](guides/crafting/weaver-1-20.md)
-- [Alchemist 1–20](guides/crafting/alchemist-1-20.md)
-- [Culinarian 1–20](guides/crafting/culinarian-1-20.md)
+| Class | Levels 1–20 research draft | Levels 20–35 research draft |
+|---|---|---|
+| Carpenter | [Page](../crafting/carpenter/1-20-research.html) | [Page](../crafting/carpenter/20-35.html) |
+| Blacksmith | [Page](../crafting/blacksmith/1-20-research.html) | [Page](../crafting/blacksmith/20-35.html) |
+| Armorer | [Page](../crafting/armorer/1-20-research.html) | [Page](../crafting/armorer/20-35.html) |
+| Goldsmith | [Page](../crafting/goldsmith/1-20-research.html) | [Page](../crafting/goldsmith/20-35.html) |
+| Leatherworker | [Page](../crafting/leatherworker/1-20-research.html) | [Page](../crafting/leatherworker/20-35.html) |
+| Weaver | [Page](../crafting/weaver/1-20-research.html) | [Page](../crafting/weaver/20-35.html) |
+| Alchemist | [Page](../crafting/alchemist/1-20-research.html) | [Page](../crafting/alchemist/20-35.html) |
+| Culinarian | [Page](../crafting/culinarian/1-20-research.html) | [Page](../crafting/culinarian/20-35.html) |
 
 ## Core terms
 
