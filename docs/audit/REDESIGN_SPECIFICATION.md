@@ -83,3 +83,10 @@ At 370px and below the home discovery cards use one column. Reduced-motion prefe
 - Preserve SEO title and description values; no factual guide prose or draft status is changed by this redesign.
 - Use absolute root paths for site navigation because the production host serves a root-based static site.
 - Run route and viewport checks against a local HTTP server, not `file://`.
+
+## Implementation notes
+
+- At phone widths the guide contents links wrap and become static so they do not obscure the reading area; the persistent anchor bar is limited to wider desktop layouts.
+- Table wrappers expose keyboard focus with a visible outline, group semantics, and an accessible scroll label. On narrow screens they contain horizontal table scrolling.
+- Global navigation links have a minimum 40px touch height on mobile.
+- The implementation retains static HTML/CSS and adds no packages, build step, JavaScript, or external service.

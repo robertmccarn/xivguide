@@ -5,7 +5,7 @@
 
 ## How to browse the full collection
 
-- [Before production captures](../../audit/screenshots/)
+- [Before production captures](../../audit/screenshots/before/)
 - [After local redesign captures](../../audit/screenshots/after/)
 - [Live route inventory and technical audit](LIVE_SITE_AUDIT.md)
 - [Redesign specification](REDESIGN_SPECIFICATION.md)
@@ -14,14 +14,14 @@
 
 | Page / viewport | Before | After |
 |---|---|---|
-| Home · desktop | `audit/screenshots/home/desktop.png` | `audit/screenshots/after/home/desktop.png` |
-| Home · tablet | `audit/screenshots/home/tablet.png` | `audit/screenshots/after/home/tablet.png` |
-| Home · mobile | `audit/screenshots/home/mobile.png` | `audit/screenshots/after/home/mobile.png` |
-| Crafting library · desktop | `audit/screenshots/crafting/desktop.png` | `audit/screenshots/after/crafting/desktop.png` |
-| Crafting library · mobile | `audit/screenshots/crafting/mobile.png` | `audit/screenshots/after/crafting/mobile.png` |
-| Carpenter 1–20 · desktop | `audit/screenshots/crafting-carpenter-1-20/desktop.png` | `audit/screenshots/after/crafting-carpenter-1-20/desktop.png` |
-| Carpenter 1–20 · tablet | `audit/screenshots/crafting-carpenter-1-20/tablet.png` | `audit/screenshots/after/crafting-carpenter-1-20/tablet.png` |
-| Carpenter 1–20 · mobile | `audit/screenshots/crafting-carpenter-1-20/mobile.png` | `audit/screenshots/after/crafting-carpenter-1-20/mobile.png` |
+| Home · desktop | `audit/screenshots/before/home/desktop.png` | `audit/screenshots/after/home/desktop.png` |
+| Home · tablet | `audit/screenshots/before/home/tablet.png` | `audit/screenshots/after/home/tablet.png` |
+| Home · mobile | `audit/screenshots/before/home/mobile.png` | `audit/screenshots/after/home/mobile.png` |
+| Crafting library · desktop | `audit/screenshots/before/crafting/desktop.png` | `audit/screenshots/after/crafting/desktop.png` |
+| Crafting library · mobile | `audit/screenshots/before/crafting/mobile.png` | `audit/screenshots/after/crafting/mobile.png` |
+| Carpenter 1–20 · desktop | `audit/screenshots/before/crafting-carpenter-1-20/desktop.png` | `audit/screenshots/after/crafting-carpenter-1-20/desktop.png` |
+| Carpenter 1–20 · tablet | `audit/screenshots/before/crafting-carpenter-1-20/tablet.png` | `audit/screenshots/after/crafting-carpenter-1-20/tablet.png` |
+| Carpenter 1–20 · mobile | `audit/screenshots/before/crafting-carpenter-1-20/mobile.png` | `audit/screenshots/after/crafting-carpenter-1-20/mobile.png` |
 
 ## Review notes
 

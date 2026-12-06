@@ -16,7 +16,7 @@
 
 ## Route inventory
 
-All listed routes returned HTTP 200 and browser `document.title` / H1 / description were observed across the route crawl. The browser canonicalized `.html`-less requests to the deployed static file routes; current hub links use the source `.html` paths. The routes were rendered at 1440×1000, 768×1024, and 390×844. `audit/screenshots/<route-slug>/{desktop,tablet,mobile}.png` contains one full-page capture per route and size (57 images total).
+All listed routes returned HTTP 200 and browser `document.title` / H1 / description were observed across the route crawl. The browser canonicalized `.html`-less requests to the deployed static file routes; current hub links use the source `.html` paths. The routes were rendered at 1440×1000, 768×1024, and 390×844. `audit/screenshots/before/<route-slug>/{desktop,tablet,mobile}.png` contains one full-page capture per route and size (57 images total).
 
 | Production URL path | Page type / template | Navigation entry | Content status | Result |
 |---|---|---|---|---|
@@ -30,7 +30,7 @@ All listed routes returned HTTP 200 and browser `document.title` / H1 / descript
 
 ## Screenshots and visual audit
 
-Screenshot root: [`../../audit/screenshots`](../../audit/screenshots/)
+Screenshot root: [`../../audit/screenshots/before`](../../audit/screenshots/before/)
 
 - Homepage: `home/{desktop,tablet,mobile}.png`
 - Hub: `crafting/{desktop,tablet,mobile}.png`
@@ -41,7 +41,7 @@ Screenshot root: [`../../audit/screenshots`](../../audit/screenshots/)
 
 - Explorer’s Journal identity is immediately recognizable: parchment ground, forest header, Literata serif display text, DM Sans body copy, cartographic art built in markup/styles, and journal-style callouts.
 - The large hero and four-card “Choose your path” section take considerable vertical space. Only Crafting points to a library; other categories route to the note rather than distinct destinations.
-- At 768px the header wraps its primary CTA onto a second row. At 390px the menu stays in a horizontal row, leaving “Repository” partially clipped in the interactive capture. The route step numbers/icons visually overlap the decorative numbering in the narrow capture. Compare the [production homepage mobile capture](../../audit/screenshots/home/mobile.png) with the [redesigned homepage mobile capture](../../audit/screenshots/after/home/mobile.png): the redesign uses a two-column discovery grid and removes the duplicate-looking number treatment.
+- At 768px the header wraps its primary CTA onto a second row. At 390px the menu stays in a horizontal row, leaving “Repository” partially clipped in the interactive capture. The route step numbers/icons visually overlap the decorative numbering in the narrow capture. Compare the [production homepage mobile capture](../../audit/screenshots/before/home/mobile.png) with the [redesigned homepage mobile capture](../../audit/screenshots/after/home/mobile.png): the redesign uses a two-column discovery grid and removes the duplicate-looking number treatment.
 
 ### Crafting hub
 
@@ -53,7 +53,7 @@ Screenshot root: [`../../audit/screenshots`](../../audit/screenshots/)
 
 - The production stylesheet loads, but overlapping global/template rules produce an unreadable scope notice, overly narrow route cards, and light table text on light rows in the captured mobile view.
 - The stylesheet source contains legacy global dark surfaces and pale text rules that conflict with the journal paper palette. The captured notice and table cells show the practical result. Metadata pills are also low contrast on paper.
-- At 390px the production route cards narrow their text into short stacked fragments. Three wide tables require horizontal scrolling and provide no visible scroll hint. The redesign retains contained scrolling and adds a cue. See [production Carpenter mobile capture](../../audit/screenshots/crafting-carpenter-1-20/mobile.png): the route cards become excessively narrow, the “Who this route assumes” notice is dark-on-dark, and white table text blends into the paper rows. The corresponding [redesigned Carpenter mobile capture](../../audit/screenshots/after/crafting-carpenter-1-20/mobile.png) shows stacked route cards and readable notice/card colors; table text remains within a horizontally scrollable table with a visible cue.
+- At 390px the production route cards narrow their text into short stacked fragments. Three wide tables require horizontal scrolling and provide no visible scroll hint. The redesign retains contained scrolling and adds a cue. See [production Carpenter mobile capture](../../audit/screenshots/before/crafting-carpenter-1-20/mobile.png): the route cards become excessively narrow, the “Who this route assumes” notice is dark-on-dark, and white table text blends into the paper rows. The corresponding [redesigned Carpenter mobile capture](../../audit/screenshots/after/crafting-carpenter-1-20/mobile.png) shows stacked route cards and readable notice/card colors; table text remains within a horizontally scrollable table with a visible cue.
 - At 768px, earlier local preview showed guild details squeezing into two columns. The working CSS now stacks that detail split under 900px.
 
 ### Editorial pages
@@ -116,7 +116,7 @@ The finalized component system, token values, page architecture and viewport rul
 - Implemented on branch `redesign/live-site-overhaul`, based on production `main` SHA `9499e19809ec3d1b2fd826c0506ce152cba9e1d5`.
 - Replaced the accumulated, conflicting stylesheet with one compact, unified journal design system. Retained the original forest-and-paper identity while unifying colors, type, page family components, and breakpoints.
 - Added a clear published Carpenter route link on home; labelled planned category cards “in research”; added an accessible contents nav and skip links. Preserved all current route paths, page titles/descriptions, and all published/draft prose.
-- Captured 57 production “before” and 57 local redesign “after” screenshots in `audit/screenshots/` and `audit/screenshots/after/`, at the specified viewport sizes.
+- Captured 57 production “before” and 57 local redesign “after” screenshots in `audit/screenshots/before/` and `audit/screenshots/after/`, at the specified viewport sizes.
 - Local Playwright verification: 19 routes × 3 sizes = 57 HTTP 200 page loads; the local stylesheet loaded, and no document-level overflow occurred at 1440, 768, or 390px. All 19 pages have skip links, a main landmark, and labelled primary navigation. All 16 editorial routes retained their draft markers. All 19 discovered internal page destinations returned 200; duplicate IDs were absent. One tablet capture had two Google Fonts file requests fail; the system font fallback rendered successfully.
 - `git diff --check` passes. See [`SCREENSHOT_COMPARISON.md`](SCREENSHOT_COMPARISON.md) for the capture index and visual review notes.
 - No deployment or merge was performed.
@@ -124,5 +124,5 @@ The finalized component system, token values, page architecture and viewport rul
 ## Remaining limitations
 
 - No live Cloudflare account/deployment metadata was available; this audit did not reproduce a delivery failure.
-- LCP/CLS, exhaustive external-link checks, full keyboard walkthrough and formal WCAG contrast calculations remain to be verified.
+- LCP/CLS, exhaustive external-link checks, formal screen-reader review and exhaustive page-wide contrast audit remain outstanding.
 - `capture_live.py` and `live_diagnostics.py` are audit utilities; they do not change production.

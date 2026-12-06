@@ -1,6 +1,6 @@
 from pathlib import Path
 from playwright.sync_api import sync_playwright
-base='https://xivguide.robertmccarn.workers.dev'; outdir=Path('audit/screenshots')
+base='https://xivguide.robertmccarn.workers.dev'; outdir=Path('audit/screenshots/before')
 classes=['carpenter','blacksmith','armorer','goldsmith','leatherworker','weaver','alchemist','culinarian']
 routes=['/','/crafting/','/crafting/carpenter/1-20.html']+[f'/crafting/{c}/{level}' for c in classes for level in ('1-20-research.html','20-35.html')]
 views=[('desktop',1440,1000),('tablet',768,1024),('mobile',390,844)]
